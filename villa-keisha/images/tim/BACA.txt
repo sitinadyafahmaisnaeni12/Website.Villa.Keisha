@@ -1,0 +1,7 @@
+Taruh foto anggota di folder ini dengan nama persis:
+
+tsaqif.jpg
+nadya.jpg
+farhan.jpg
+
+Foto persegi paling pas. Selama file belum ada, website menampilkan gambar siluet.

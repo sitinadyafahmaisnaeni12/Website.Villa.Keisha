@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320" preserveAspectRatio="none"><style>.k{animation:g 22s ease-in-out infinite alternate}.k2{animation-duration:31s;animation-direction:alternate-reverse}@keyframes g{from{transform:translateX(-90px)}to{transform:translateX(90px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<path d="M0 190L180 90l140 70 210-130 200 140 170-90 190 110 180-80 170 90v130H0z" fill="#c4dfc3"/>
+<g class="k" fill="#fff" opacity=".6"><ellipse cx="330" cy="190" rx="330" ry="22"/><ellipse cx="1130" cy="175" rx="270" ry="18"/></g>
+<path d="M0 240q180-90 390-30t420-20 360 10 270-20v150H0z" fill="#a5cbaa"/>
+<g class="k k2" fill="#fff" opacity=".5"><ellipse cx="760" cy="248" rx="420" ry="20"/></g>
+<path d="M0 285q260-55 520-10t520-5 400 0v60H0z" fill="#86b592"/></svg>
